@@ -1,0 +1,97 @@
+/* src/About.css */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+.about-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  /* Save your about background image as about_bg.png inside assets folder */
+  background: url('./assets/about_bg.png') no-repeat center center/cover;
+  display: flex;
+  align-items: center; /* Vertically center everything */
+  padding: 5rem;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  backface-visibility: hidden;
+}
+
+/* Same dark cozy dimming overlay as Home page */
+.about-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(44, 42, 38, 0.6); /* Slightly darker overlay for text readability */
+  z-index: 1;
+}
+
+.about-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1100px; /* Limits width to match screenshot layout lines */
+  margin: 0 auto;
+}
+
+/* Top Header Design */
+.about-header {
+  width: 100%;
+  margin-bottom: 4rem;
+}
+
+.about-title {
+  font-family: 'Crimson Text', serif;
+  font-size: 2.2rem;
+  color: #dfdbd3; /* Light beige/white header text */
+  letter-spacing: 3px;
+  font-weight: 400;
+  margin-bottom: 0.8rem;
+}
+
+.about-header-line {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(223, 219, 211, 0.4); /* Muted white horizontal line */
+}
+
+/* Paragraph Content Elements */
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem; /* Space between two paragraphs */
+  max-width: 950px;
+}
+
+.about-text-cursive {
+  font-family: 'Caveat', cursive;
+  font-size: 1.85rem; /* Clean handwriting style display size */
+  color: #dfdbd3;
+  line-height: 1.5;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+}
+
+/* All-caps Highlight Text at the end */
+.about-highlight {
+  font-family: 'Crimson Text', serif;
+  font-size: 1.6rem;
+  color: #dfdbd3;
+  letter-spacing: 1.5px;
+  font-weight: 400;
+  display: inline;
+  line-height: 1.6;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 3rem 2rem;
+  }
+  .about-text-cursive {
+    font-size: 1.5rem;
+  }
+  .about-highlight {
+    font-size: 1.3rem;
+  }
+}

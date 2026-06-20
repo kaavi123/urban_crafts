@@ -1,0 +1,232 @@
+/* src/ProjectsContact.css */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+.projects-contact-section {
+  background-color: #F6F1EA; /* Specified light beige bg */
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= PROJECTS SECTION CSS ================= */
+.projects-container {
+  display: flex;
+  width: 100%;
+  padding: 4rem 5rem;
+  border-bottom: 1px solid rgba(211, 117, 117, 0.4); /* Blend connector separator */
+}
+
+.project-image-side {
+  flex: 1.2;
+  display: flex;
+  align-items: center;
+}
+
+.featured-project-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.project-text-side {
+  flex: 1.8;
+  background-color: #EEE6DB; /* Specified card boxes box-color */
+  display: flex;
+  align-items: center;
+  padding: 3rem 4rem;
+  position: relative;
+}
+
+.project-info-block {
+  flex: 1.2;
+}
+
+.project-label {
+  font-family: 'Crimson Text', serif;
+  font-size: 1.2rem;
+  color: #9A3640;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.project-headline-cursive {
+  font-family: 'Caveat', cursive;
+  font-size: 3.5rem;
+  color: #9A3640;
+  line-height: 1.1;
+  font-weight: 500;
+  margin-bottom: 2.5rem;
+}
+
+.view-projects-btn {
+  font-family: 'Crimson Text', serif;
+  font-size: 1rem;
+  color: #9A3640;
+  text-decoration: none;
+  border-bottom: 1px solid #9A3640;
+  padding-bottom: 3px;
+  letter-spacing: 1px;
+}
+
+.project-vertical-divider {
+  width: 1px;
+  height: 160px;
+  background-color: #D37575; /* Specified line color */
+  margin: 0 3rem;
+}
+
+.project-quote-block {
+  flex: 1.4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-quote-text {
+  font-family: 'Caveat', cursive;
+  font-size: 1.8rem;
+  color: #9A3640;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.project-author {
+  font-family: 'Crimson Text', serif;
+  font-size: 0.95rem;
+  color: #9A3640;
+  letter-spacing: 1px;
+}
+
+/* ================= FOOTER SECTION CSS ================= */
+.footer-container {
+  padding: 5rem 5rem 3rem 5rem;
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+}
+
+.footer-cols {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.footer-col-form {
+  flex: 1.5;
+}
+
+.footer-heading {
+  font-family: 'Crimson Text', serif;
+  font-size: 1.3rem;
+  color: #9A3640;
+  letter-spacing: 2px;
+  margin-bottom: 2.5rem;
+  font-weight: 600;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  max-width: 400px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+}
+
+.form-group label {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  color: #9A3640;
+  width: 120px;
+  letter-spacing: 1px;
+}
+
+.form-input {
+  flex: 1;
+  background-color: #EEE6DB; /* Input field background match boxes color */
+  border: none;
+  outline: none;
+  height: 38px;
+  border-radius: 20px; /* Pillow oval shape input styling */
+  padding: 0 1.5rem;
+  font-family: 'Crimson Text', serif;
+  font-size: 1.1rem;
+  color: #9A3640;
+}
+
+.footer-col-links {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* Push items right like screenshot */
+  text-align: right;
+}
+
+.footer-links-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-links-list a {
+  text-decoration: none;
+  font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+  color: #9A3640;
+  letter-spacing: 0.5px;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links-list a:hover {
+  opacity: 0.7;
+}
+
+.footer-bottom-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #D37575; /* Bottom horizon rule color */
+  margin: 4rem 0 2rem 0;
+}
+
+.footer-logo {
+  font-family: 'Crimson Text', serif;
+  font-size: 2.2rem;
+  letter-spacing: 3px;
+  color: #9A3640;
+  font-weight: 600;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 1024px) {
+  .projects-container {
+    flex-direction: column;
+    padding: 2rem;
+  }
+  .project-text-side {
+    flex-direction: column;
+    padding: 2rem;
+    align-items: flex-start;
+  }
+  .project-vertical-divider {
+    width: 100%;
+    height: 1px;
+    margin: 2rem 0;
+  }
+  .footer-cols {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  .footer-col-links {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .footer-container {
+    padding: 2rem;
+  }
+}

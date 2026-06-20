@@ -1,0 +1,20 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Isse pure page par anchor click smooth transitions active karega */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #F6F1EA;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

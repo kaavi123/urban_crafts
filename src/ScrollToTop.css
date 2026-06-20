@@ -1,0 +1,50 @@
+/* src/ScrollToTop.css */
+.scroll-to-top {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background-color: #9A3640; /* Aapka signature brand color */
+  color: #F6F1EA; /* Cream colored light arrow text */
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  
+  /* Initial hidden state animation styling */
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+  pointer-events: none;
+}
+
+/* Dynamic show wrapper trigger */
+.scroll-to-top.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.scroll-to-top:hover {
+  background-color: #2C2A26; /* Dark slate hover state */
+  transform: scale(1.1);
+}
+
+.arrow-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .scroll-to-top {
+    bottom: 25px;
+    right: 25px;
+    width: 40px;
+    height: 40px;
+  }
+}

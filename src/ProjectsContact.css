@@ -1,20 +1,18 @@
-/* src/ProjectsContact.css */
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
 .projects-contact-section {
-  background-color: #F6F1EA; /* Specified light beige bg */
+  background-color: #F6F1EA;
   width: 100%;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
-/* ================= PROJECTS SECTION CSS ================= */
 .projects-container {
   display: flex;
   width: 100%;
   padding: 4rem 5rem;
-  border-bottom: 1px solid rgba(211, 117, 117, 0.4); /* Blend connector separator */
+  border-bottom: 1px solid rgba(211, 117, 117, 0.4);
 }
 
 .project-image-side {
@@ -32,7 +30,7 @@
 
 .project-text-side {
   flex: 1.8;
-  background-color: #EEE6DB; /* Specified card boxes box-color */
+  background-color: #EEE6DB;
   display: flex;
   align-items: center;
   padding: 3rem 4rem;
@@ -73,7 +71,7 @@
 .project-vertical-divider {
   width: 1px;
   height: 160px;
-  background-color: #D37575; /* Specified line color */
+  background-color: #D37575;
   margin: 0 3rem;
 }
 
@@ -99,7 +97,6 @@
   letter-spacing: 1px;
 }
 
-/* ================= FOOTER SECTION CSS ================= */
 .footer-container {
   padding: 5rem 5rem 3rem 5rem;
   display: flex;
@@ -148,11 +145,11 @@
 
 .form-input {
   flex: 1;
-  background-color: #EEE6DB; /* Input field background match boxes color */
+  background-color: #EEE6DB;
   border: none;
   outline: none;
   height: 38px;
-  border-radius: 20px; /* Pillow oval shape input styling */
+  border-radius: 20px;
   padding: 0 1.5rem;
   font-family: 'Crimson Text', serif;
   font-size: 1.1rem;
@@ -163,7 +160,7 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  align-items: flex-end; /* Push items right like screenshot */
+  align-items: flex-end;
   text-align: right;
 }
 
@@ -190,7 +187,7 @@
 .footer-bottom-divider {
   width: 100%;
   height: 1px;
-  background-color: #D37575; /* Bottom horizon rule color */
+  background-color: #D37575;
   margin: 4rem 0 2rem 0;
 }
 
@@ -202,31 +199,53 @@
   font-weight: 600;
 }
 
-/* ================= RESPONSIVE DESIGN ================= */
-@media (max-width: 1024px) {
+/* ================= PHONE & TABLET FIXES ================= */
+@media (max-width: 768px) {
   .projects-container {
     flex-direction: column;
-    padding: 2rem;
+    padding: 3rem 1.5rem;
+    gap: 1.5rem;
   }
   .project-text-side {
     flex-direction: column;
-    padding: 2rem;
+    padding: 2rem 1.5rem;
     align-items: flex-start;
+    gap: 1.5rem;
   }
   .project-vertical-divider {
     width: 100%;
     height: 1px;
-    margin: 2rem 0;
+    margin: 1rem 0;
+  }
+  .project-headline-cursive {
+    font-size: 2.6rem;
+  }
+  .project-quote-text {
+    font-size: 1.5rem;
+  }
+  .footer-container {
+    padding: 3rem 1.5rem;
   }
   .footer-cols {
     flex-direction: column;
-    gap: 3rem;
+    gap: 2.5rem;
+  }
+  .form-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .form-group label {
+    width: 100%;
+  }
+  .form-input {
+    width: 100%;
   }
   .footer-col-links {
     align-items: flex-start;
     text-align: left;
   }
-  .footer-container {
-    padding: 2rem;
+  .footer-logo {
+    font-size: 1.8rem;
   }
 }
